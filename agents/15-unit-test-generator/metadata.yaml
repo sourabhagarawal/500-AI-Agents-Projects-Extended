@@ -1,6 +1,6 @@
 title: unit-test-generator-agent
 description: Generates comprehensive pytest test suites from Python code
-author: ashishpatel26
+author: sourabhagarawal
 language: python
 framework: langchain
 tags: [testing, pytest, code-quality, automation, software-development]

@@ -12,8 +12,8 @@
 
 If you discover a security vulnerability in this repository or any of the agent implementations, please report it responsibly:
 
-1. **Email**: ashishpatel.ce.2011@gmail.com with subject `[SECURITY] 500-AI-Agents-Projects`
-2. **GitHub**: Use [GitHub's private security advisory](https://github.com/ashishpatel26/500-AI-Agents-Projects/security/advisories/new)
+1. **Email**: agarawal.sourabh@gmail.com with subject `[SECURITY] 500-AI-Agents-Projects`
+2. **GitHub**: Use [GitHub's private security advisory](https://github.com/sourabhagarawal/500-AI-Agents-Projects-Extended/security/advisories/new)
 
 ### What to include
 
